@@ -1,0 +1,15 @@
+#define img_format 1
+#define img_width 9
+#define img_height 2
+#define img_ncolors 2
+#define img_chars_per_pixel 1
+#define img_hotspot_x 7
+#define img_hotspot_y 65535
+static char * img_colors[] = {
+". ", "black",
+"# ", "red"
+};
+static char * img_pixels[] = {
+"....###  ",
+"#.  . . #"
+};

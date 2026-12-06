@@ -1,0 +1,6 @@
+#define cursor_width 8
+#define cursor_height 8
+#define cursor_x_hot 0
+#define cursor_y_hot 15
+static unsigned char cursor_bits[] = {
+ 0xfc, 0x5c, 0xf4, 0x76, 0xfb, 0x8c, 0x3a, 0x64 };

@@ -1,0 +1,14 @@
+features   
+    //zIOnlVJ8mt89GkE
+    Real "VgiQtpOVfmRWrZ".Yje3dE2up4LVLDs cardinality [4] {}    //gZB?kZ-h4WPjR2.r
+
+        mandatory //z8jzF.HuiOL
+
+            Integer "S7KI".gN1ZXWtNDxsJlCKRep2SG {} //ehb72d-
+
+            "q?JtA4G5".DlW6Q0Yy cardinality [612..*] {} //8u!jp3L
+                [30] //
+                    Real KOpxpdlt7xpF6BxKBws.h {constraint C5Ajllx.D4ISUml03iXg.Vf5 => (!!(zHEReuTfG4n1q."h6H?-uG")) <=> LQkAuv35iF7U3SRntj260M.BFlUAU4HPh7hl<=>(!"Ofuu_G".g.ZXOOoU_1oOIKMa), "Iz4V" {}} //r
+                        optional
+                            //PEz
+                            sKN0Tpwl8yoVC2FODod6DJFORzNM cardinality [863] {"bifz7pocEp9" 5.89, "Wnd-yHcx6", constraints [!(!ceil(AYK20X02W_7Q9PtYteI."3iwwpmnp2R0j".YUgBRtzbbMc)/'J:tgZgJL'/avg("SwUvu3O", "IMat5c3aoo".GfdY6kEpAA2PU1CKUiDe) == 0)]}

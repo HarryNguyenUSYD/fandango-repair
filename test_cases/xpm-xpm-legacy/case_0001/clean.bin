@@ -1,0 +1,9 @@
+/* XPM */
+static char * p[] = {
+"8 3 2 1 0 65535",
+"a m white m black m %af699c s black g4 #0F1 s red s gray50 s red g red g4 gray50 m red c #B92558a5f8e9 g #dD070C415 g red s #922995Dc840b m gray50 m white g #c4AD68f3CbBf",
+"b m %AA397d g None m black",
+"abbaabaa",
+"aabaabaa",
+"bbbbaaba"
+};

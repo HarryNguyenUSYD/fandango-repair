@@ -1,0 +1,9 @@
+/* XPM */
+static char * gp4mX[] = {
+"4 3 2 1 0 7",
+"a g4 None m #2fD g4 %3Afcba g4 #5Be s gray50 g #B38 m red s #c356cD m #68B90EDCA",
+"b g #5aeE66 s #E2d10Bd7a2Fb g4 gray50 g4 #A31D265CF g white c red m red g gray50 c None m %d198E9 c #cd030f c %AFBf1C g #5CbB5B g #F14 g %d1EEeA",
+"bbab",
+"aaaa",
+"baba"
+};

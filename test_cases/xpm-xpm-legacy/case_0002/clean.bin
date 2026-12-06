@@ -1,0 +1,9 @@
+/* XPM */
+static char * tMcL[] = {
+"6 3 2 1 65535 7",
+"a m %afb5ED g4 white g white g red g4 gray50 s black s None c None g4 black g4 #B8455a c None c red g #0E4acCFaA",
+"b s #a17 g4 gray50 s #330 m red m gray50 s %dB9B90 c None g #7F63cBCE4BC3 s #F9BE4B g white g #2B5b4D",
+"abbabb",
+"ababaa",
+"abbaba"
+};

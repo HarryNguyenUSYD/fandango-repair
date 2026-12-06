@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "png-png-container/case_0001",
+      "directory": "mini-test-cases/png-png-container/case_0001",
+      "fan_file": "validator/png-png-container.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 3.960612200000469
+    },
+    {
+      "id": "png-png-container/case_0002",
+      "directory": "mini-test-cases/png-png-container/case_0002",
+      "fan_file": "validator/png-png-container.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 4.29030480000074
+    },
+    {
+      "id": "png-png-container/case_0003",
+      "directory": "mini-test-cases/png-png-container/case_0003",
+      "fan_file": "validator/png-png-container.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 4.202615800000785
+    },
+    {
+      "id": "png-png-container/case_0004",
+      "directory": "mini-test-cases/png-png-container/case_0004",
+      "fan_file": "validator/png-png-container.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 4.52011930000117
+    },
+    {
+      "id": "png-png-container/case_0005",
+      "directory": "mini-test-cases/png-png-container/case_0005",
+      "fan_file": "validator/png-png-container.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 4.495269900000494
+    },
+    {
+      "id": "tiff-tiff/case_0001",
+      "directory": "mini-test-cases/tiff-tiff/case_0001",
+      "fan_file": "validator/tiff-tiff.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.5289023000004818
+    },
+    {
+      "id": "tiff-tiff/case_0002",
+      "directory": "mini-test-cases/tiff-tiff/case_0002",
+      "fan_file": "validator/tiff-tiff.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.4400181000000885
+    },
+    {
+      "id": "tiff-tiff/case_0003",
+      "directory": "mini-test-cases/tiff-tiff/case_0003",
+      "fan_file": "validator/tiff-tiff.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.4437211999993451
+    },
+    {
+      "id": "tiff-tiff/case_0004",
+      "directory": "mini-test-cases/tiff-tiff/case_0004",
+      "fan_file": "validator/tiff-tiff.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.4835112999990088
+    },
+    {
+      "id": "tiff-tiff/case_0005",
+      "directory": "mini-test-cases/tiff-tiff/case_0005",
+      "fan_file": "validator/tiff-tiff.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.5081485999999131
+    },
+    {
+      "id": "wav-wav/case_0001",
+      "directory": "mini-test-cases/wav-wav/case_0001",
+      "fan_file": "validator/wav-wav.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.7177587000005587
+    },
+    {
+      "id": "wav-wav/case_0002",
+      "directory": "mini-test-cases/wav-wav/case_0002",
+      "fan_file": "validator/wav-wav.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.605808700000125
+    },
+    {
+      "id": "wav-wav/case_0003",
+      "directory": "mini-test-cases/wav-wav/case_0003",
+      "fan_file": "validator/wav-wav.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.8550309000002017
+    },
+    {
+      "id": "wav-wav/case_0004",
+      "directory": "mini-test-cases/wav-wav/case_0004",
+      "fan_file": "validator/wav-wav.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.8293118000001414
+    },
+    {
+      "id": "wav-wav/case_0005",
+      "directory": "mini-test-cases/wav-wav/case_0005",
+      "fan_file": "validator/wav-wav.fan",
+      "corruption_attempts": 1,
+      "generation_seconds": 1.6301063999999315
+    }
+  ]
+}
